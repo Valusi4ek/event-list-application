@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang = "ru">
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link rel = "stylesheet" type = "text/css" href = "css/styles.css">
+    <title>Title</title>
+</head>
+<body>
+    <div class = "container1">
+        <div class = "header">
+            <h1>Дневник задач</h1>
+        </div>
+        <!-- Button trigger modal -->
+        <div class = "controls">
+            <button type="button" class="btn add-event" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Добавить задачу
+            </button>
+        </div>
+        
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Добавьте задачу</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="nameEvent1" class="form-label">Назовите событие</label>
+                            <input type="text" class="form-control" id="nameEvent1" placeholder="Название задачи">
+                        </div>
+                        <div class="mb-3">
+                            <label for="dateEvent1" class="form-label">Дата выполнения</label>
+                            <input type="datetime-local" class="form-control" id="dateEvent1"></input>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn close-save" data-bs-dismiss="modal">Закрыть</button>
+                        <button type="button" id="add-btn" class="btn close-save">Сохранить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="zones">
+            <div class="drop-zone" id="zone1">
+                <h2>Запланированные задачи</h2>
+            
+            </div>
+            <div class="drop-zone" id="zone2">
+                <h2>Выполненные задачи</h2>
+            
+            </div>
+            <div class="drop-zone" id="zone3">
+                <h2>Архив задач</h2>
+            </div>
+        </div>
+    </div>
+    <script src = "bootstrap/bootstrap.bundle.min.js"></script>
+    <script type = "text/javascript" src = "js/index.js"></script>
+</body>
+</html>
